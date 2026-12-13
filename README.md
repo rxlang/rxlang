@@ -11,7 +11,7 @@
 [![platform](https://img.shields.io/badge/platform-linux%20%7C%20aarch64%20%7C%20armv7%20%7C%20i686%20%7C%20bionic-lightgrey.svg)](https://github.com/rxlang/x-lang/releases/tag/latest)
 [![release](https://img.shields.io/badge/release-latest-orange.svg)](https://github.com/rxlang/x-lang/releases/tag/latest)
 
-[核心仓库](https://github.com/rxlang/x-lang) · [文档中心](https://github.com/rxlang/x-lang/tree/master/docs) · [Gitee 国内镜像](https://gitee.com/gitrtcn/x-lang) · [下载安装](https://github.com/rxlang/x-lang#一键安装与自动更新)
+[**官网**](https://rxlang.github.io) · [核心仓库](https://github.com/rxlang/x-lang) · [v1.0.0](https://github.com/rxlang/x-lang/releases/tag/v1.0.0) · [文档中心](https://github.com/rxlang/x-lang/tree/master/docs) · [Gitee 镜像](https://gitee.com/gitrtcn/x-lang)
 
 </div>
 
@@ -34,6 +34,8 @@
 | 仓库 | 说明 |
 | --- | --- |
 | **[rxlang/x-lang](https://github.com/rxlang/x-lang)** | 语言实现：编译器、VM、JIT、标准库、CLI 与文档（本组织主项目） |
+| **[rxlang/x-lang-syntax](https://github.com/rxlang/x-lang-syntax)** | 语法高亮：TextMate（VS Code / Sublime）+ MT 管理器（Android） |
+| **[官网](https://rxlang.github.io)** | 项目主页：特性、快速开始、六平台下载与生态入口 |
 | **[Gitee 镜像](https://gitee.com/gitrtcn/x-lang)** | 国内代码镜像与 release 附件，安装 / 自更新自动优先走此源 |
 
 ## 快速开始
