@@ -11,7 +11,7 @@
 [![platform](https://img.shields.io/badge/platform-linux%20%7C%20aarch64%20%7C%20armv7%20%7C%20i686%20%7C%20bionic-lightgrey.svg)](https://github.com/rxlang/x-lang/releases/tag/latest)
 [![release](https://img.shields.io/badge/release-latest-orange.svg)](https://github.com/rxlang/x-lang/releases/tag/latest)
 
-[**官网**](https://rxlang.github.io) · [核心仓库](https://github.com/rxlang/x-lang) · [v1.0.0](https://github.com/rxlang/x-lang/releases/tag/v1.0.0) · [文档中心](https://github.com/rxlang/x-lang/tree/master/docs) · [Gitee 镜像](https://gitee.com/gitrtcn/x-lang)
+[**官网**](https://rxlang.github.io) · [文档](https://rxlang.github.io/docs/) · [常见问题](https://rxlang.github.io/fqa/) · [核心仓库](https://github.com/rxlang/x-lang) · [v1.0.0](https://github.com/rxlang/x-lang/releases/tag/v1.0.0) · [Gitee 镜像](https://gitee.com/gitrtcn/x-lang)
 
 </div>
 
@@ -76,9 +76,11 @@ xen build hello.x -o hello   # 打包为独立可执行
 
 ## 文档
 
-- [文档中心](https://github.com/rxlang/x-lang/tree/master/docs) — 按「对外 API / 内部实现」分层的完整文档
-- [语言参考](https://github.com/rxlang/x-lang/blob/master/docs/api/LANGUAGE.md) · [标准库](https://github.com/rxlang/x-lang/blob/master/docs/api/STDLIB.md) · [CLI](https://github.com/rxlang/x-lang/blob/master/docs/api/CLI.md)
-- [架构](https://github.com/rxlang/x-lang/blob/master/docs/ARCHITECTURE.md) · [性能记录](https://github.com/rxlang/x-lang/blob/master/docs/PERF.md)
+- [在线文档](https://rxlang.github.io/docs/) — 官网文档浏览器：目录树 + 搜索 + 代码高亮，27 篇文档
+- [常见问题](https://rxlang.github.io/fqa/) — 安装 / 语言 / 包机制 / 性能 / 贡献等 18 条问答
+- [语言参考](https://rxlang.github.io/docs/#api/LANGUAGE) · [标准库](https://rxlang.github.io/docs/#api/STDLIB) · [CLI](https://rxlang.github.io/docs/#api/CLI)
+- [架构](https://rxlang.github.io/docs/#ARCHITECTURE) · [性能记录](https://rxlang.github.io/docs/#PERF)
+- 文档源文件见 [x-lang/docs](https://github.com/rxlang/x-lang/tree/master/docs)
 
 ## 参与贡献
 
