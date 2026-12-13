@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.png" alt="rxlang logo" width="180" />
+
 # rxlang
 
 **一门 Python 风格、可编译、带 JIT 的脚本语言，及其周边生态。**
